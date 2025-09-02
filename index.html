@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga 10 Utos para sa Pag-unlad mula sa Monogamiya patungo sa Etikal na Di-Monogamiya</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .table-container {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        .commandment-row {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .commandment-row:hover {
+            background-color: #f8f9ff;
+        }
+        
+        .number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #667eea;
+            min-width: 40px;
+            text-align: center;
+        }
+        
+        .details {
+            flex: 1;
+            padding-left: 20px;
+        }
+        
+        .rule-title {
+            font-weight: 600;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        
+        .quote {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        
+        .action {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+        }
+        
+        .image-container {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .commandment-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 2s ease;
+        }
+        
+        .glow-effect {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(102,126,234,0.5) 0%, transparent 70%);
+            opacity: 0;
+            transition: all 0.5s ease;
+            pointer-events: none;
+        }
+        
+        .key-mindsets {
+            margin-top: 40px;
+            padding: 25px;
+            background: #f8f9ff;
+            border-radius: 10px;
+        }
+        
+        .mindset-item {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .mindset-icon {
+            color: #667eea;
+            font-size: 20px;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        
+        .final-thought {
+            margin-top: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .final-thought p {
+            margin-bottom: 15px;
+        }
+        
+        .therapy-note {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        /* Animation Classes */
+        .color-shift {
+            animation: colorShift 2s infinite alternate;
+        }
+        
+        @keyframes colorShift {
+            0% { filter: saturate(1); }
+            33% { filter: saturate(1.5) hue-rotate(60deg); }
+            66% { filter: saturate(2) hue-rotate(120deg); }
+            100% { filter: saturate(1.5) hue-rotate(180deg); }
+        }
+        
+        .glow-active {
+            opacity: 1 !important;
+            animation: pulseGlow 2s infinite;
+        }
+        
+        @keyframes pulseGlow {
+            0%, 100% { transform: scale(1); opacity: 0.7; }
+            50% { transform: scale(1.1); opacity: 1; }
+        }
+        
+        @media (max-width: 768px) {
+            .commandment-row {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .details {
+                padding-left: 0;
+                margin-top: 15px;
+            }
+            
+            .image-container {
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mga 10 Utos para sa Pag-unlad mula sa Monogamiya patungo sa Etikal na Di-Monogamiya</h1>
+            <p class="subtitle">(Fokus: Kagalingan, Awtonomiya, at Etikal na Pagpipilian)</p>
+        </header>
+        
+        <div class="content">
+            <table class="table-container">
+                <!-- Utos 1 -->
+                <tr class="commandment-row" data-text="Tanggaling ang monogamiya, hindi ang mga tao. Ako ay naglalabas ng puwersa upang 'tumayo' para sa isa lamang na kasama. Ang aking halaga ay hindi tinutukoy ng eksklusibidad.">
+                    <td class="number">1</td>
+                    <td class="details">
+                        <div class="rule-title">Tanggaling ang Monogamiya, Hindi ang mga Tao</div>
+                        <div class="quote">"Ako ay naglalabas ng puwersa upang 'tumayo' para sa isa lamang na kasama. Ang aking halaga ay hindi tinutukoy ng eksklusibidad."</div>
+                        <div class="action">→ Aksyon: Huwag na huwagin ang mga pagtingin ng lipunan. Piliin ang mga relasyon na tumutugma sa iyong mga halaga, hindi sa takot sa kawalan.</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/person1/80/80.jpg" alt="Relasyon" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 2 -->
+                <tr class="commandment-row" data-text="Ang mga dating kasama na nananatiling nakatali o sumisira ay walang karapatang magkaroon ng espasyo sa aking hinaharap. Tinituon ang mga taong nagpapakita ng paggalang sa aking paglago.">
+                    <td class="number">2</td>
+                    <td class="details">
+                        <div class="rule-title">Ituturing ang Bagong Simulan sa Halip na Galit</div>
+                        <div class="quote">"Ang mga dating kasama na nananatiling nakatali o sumisira ay walang karapatang magkaroon ng espasyo sa aking hinaharap. Tinituon ang mga taong nagpapakita ng paggalang sa aking paglago."</div>
+                        <div class="action">→ Aksyon: Putulin ang mga ugnayan sa sinuman na humihinto sa iyong pag-unlad. Paligiran ang iyong sarili ng mga taong ini celebrates ang iyong ebolusyon.</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/growth1/80/80.jpg" alt="Paglago" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 3 -->
+                <tr class="commandment-row" data-text="Kung ang isang dating kasama o ikatlong partido ay nagdudulot ng dramang, iwasan ang ugnayan. Ang aking kapayapaan ay hindi pinag-uusapan.">
+                    <td class="number">3</td>
+                    <td class="details">
+                        <div class="rule-title">Sunugin ang Tulay sa Toxins, Hindi sa mga Alaala</div>
+                        <div class="quote">"Kung ang isang dating kasama o ikatlong partido ay nagdudulot ng dramang, iwasan ang ugnayan. Ang aking kapayapaan ay hindi pinag-uusapan."</div>
+                        <div class="action">→ Aksyon: Alisin ang kontak, iunfollow, at iwasan ang mga trigger. Protektahan nang matinding ang iyong panggagamot sa sakit sa ulo.</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/healing1/80/80.jpg" alt="Kagalingan" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 4 -->
+                <tr class="commandment-row" data-text="Ang pag-unlad ay hindi tungkol sa edad 30 o kahit anong bilang. Ito ay tungkol sa paghanda na mahalin nang tapat—maging solong o may marami.">
+                    <td class="number">4</td>
+                    <td class="details">
+                        <div class="rule-title">Edad Ay Bilang, Hindi Deadline</div>
+                        <div class="quote">"Ang pag-unlad ay hindi tungkol sa edad 30 o kahit anong bilang. Ito ay tungkol sa paghanda na mahalin nang tapat—maging solong o may marami."</div>
+                        <div class="action">→ Aksyon: Magpagaling sa iyong ritmo. Pagtakbo ay palitan ang isang sakit sa ibang sakit.</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/time1/80/80.jpg" alt="Oras" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 5 -->
+                <tr class="commandment-row" data-text="Kung ang dating kasama ay bumalik, tanungin: 'Nais nila ngayon ang di-monogamiya?' Kung hindi, tanggihan. Ang aking landas ay hindi kanila upang maibalik."
+                    data-text="Kung ang dating kasama ay bumalik, tanungin: 'Nais nila ngayon ang di-monogamiya?' Kung hindi, tanggihan. Ang aking landas ay hindi kanila upang maibalik.">
+                    <td class="number">5</td>
+                    <td class="details">
+                        <div class="rule-title">Muling Pagsasama Lamang Kung Nagtutugma ang mga Halaga</div>
+                        <div class="quote">"Kung ang dating kasama ay bumalik, tanungin: 'Nais nila ngayon ang di-monogamiya?' Kung hindi, tanggihan. Ang aking landas ay hindi kanila upang maibalik."</div>
+                        <div class="action">→ Aksyon: Magtakda ng malinaw na hangganan: "Ako ay nakatalagang sa etikal na di-monogamiya. Kung hindi ka makakaya na tanggapin iyon, hindi tayo maaaring muling magkita."</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/boundaries1/80/80.jpg" alt="Hangganan" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 6 -->
+                <tr class="commandment-row" data-text="Bilang isang solong tao, mag-eksplora ng mga koneksiyon nang libre. Kung nakatali, ang katotohanan sa lahat ng mga kasama ay hindi pinag-uusapan—walang lihim na mga patakaran na nagdudulot ng pagkainggit.">
+                    <td class="number">6</td>
+                    <td class="details">
+                        <div class="rule-title">Concubinage: Solong at ligtas muna</div>
+                        <div class="quote">"Bilang isang solong tao, mag-eksplora ng mga koneksiyon nang libre. Kung nakatali, ang katotohanan sa lahat ng mga kasama ay hindi pinag-uusapan—walang lihim na mga patakaran na nagdudulot ng pagkainggit."</div>
+                        <div class="action">→ Aksyon: Ilantad ang iyong istilo ng relasyon nang maaga. Iwasan ang mga nakatagong patakaran na nagdudulot ng pinsala.</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/honesty1/80/80.jpg" alt="Katotohanan" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 7 -->
+                <tr class="commandment-row" data-text="Ang opinyon ng aking ina ay mahalaga, pero ang aking mga pagpipilian ay akin. Kung siya ay nagpapawalang-bisa sa aking mga pangangailangan, limitahan ang pagkakataon."
+                    data-text="Ang opinyon ng aking ina ay mahalaga, pero ang aking mga pagpipilian ay akin. Kung siya ay nagpapawalang-bisa sa aking mga pangangailangan, limitahan ang pagkakataon.">
+                    <td class="number">7</td>
+                    <td class="details">
+                        <div class="rule-title">Respetuhin ang Ina, Pero Itanggi ang Hangganan</div>
+                        <div class="quote">"Ang opinyon ng aking ina ay mahalaga, pero ang aking mga pagpipilian ay akin. Kung siya ay nagpapawalang-bisa sa aking mga pangangailangan, limitahan ang pagkakataon."</div>
+                        <div class="action">→ Aksyon: Sabihin: "Narinig ko kayo, Ina, pero ako ay gumagawa ng buhay na naririto sa aking tunay na sarili. Sana'y maaari niyo akong suportahan."</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/family1/80/80.jpg" alt="Pamilya" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 8 -->
+                <tr class="commandment-row" data-text="Kung ang isang kasama ay buntis, ang kanilang katawan at mga pagpipilian ay kanila. Ang aking papel ay respeto, hindi pananakot."
+                    data-text="Kung ang isang kasama ay buntis, ang kanilang katawan at mga pagpipilian ay kanila. Ang aking papel ay respeto, hindi pananakot.">
+                    <td class="number">8</td>
+                    <td class="details">
+                        <div class="rule-title">Pagbubuntis = Awtonomiya, Hindi Kontrol</div>
+                        <div class="quote">"Kung ang isang kasama ay buntis, ang kanilang katawan at mga pagpipilian ay kanila. Ang aking papel ay respeto, hindi pananakot."</div>
+                        <div class="action">→ Aksyon: Suportahan ang kanilang desisyon (pag-aalaga ng bata, adopsyon, aborsyon) nang walang paghuhusga. Ang iyong pagkasangkot ay opsyonal.</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/respect1/80/80.jpg" alt="Respekto" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 9 -->
+                <tr class="commandment-row" data-text="Ang mga desisyong emosyonal ay nagdudulot ng mas maraming sakit. Ituturing ang lohika: 'Magdaragdag ba ito ng halaga sa aking buhay sa mahabang panahon?'"
+                    data-text="Ang mga desisyong emosyonal ay nagdudulot ng mas maraming sakit. Ituturing ang lohika: 'Magdaragdag ba ito ng halaga sa aking buhay sa mahabang panahon?'">
+                    <td class="number">9</td>
+                    <td class="details">
+                        <div class="rule-title">Piliin ang Utak sa Halip na mga Nasaktan na Puso</div>
+                        <div class="quote">"Ang mga desisyong emosyonal ay nagdudulot ng mas maraming sakit. Ituturing ang lohika: 'Magdaragdag ba ito ng halaga sa aking buhay sa mahabang panahon?'"</div>
+                        <div class="action">→ Aksyon: Humiga bago kumilos. Tanungin: "Ako ba ay tumatakas mula sa sakit o bumubuo ng bagong bagay?"</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/logic1/80/80.jpg" alt="Lohika" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+                
+                <!-- Utos 10 -->
+                <tr class="commandment-row" data-text="Ako ay pipiliin ang poligamiya/konsubinato upang mahalin nang maluwag—hindi upang 'manalo' laban sa mga dating kasama. Ang aking kasiyahan ay hindi ang kanilang pagkatalo."
+                    data-text="Ako ay pipiliin ang poligamiya/konsubinato upang mahalin nang maluwag—hindi upang 'manalo' laban sa mga dating kasama. Ang aking kasiyahan ay hindi ang kanilang pagkatalo.">
+                    <td class="number">10</td>
+                    <td class="details">
+                        <div class="rule-title">Di-monogamiya ay Kalayaan, Hindi Paghihiganti</div>
+                        <div class="quote">"Ako ay pipiliin ang poligamiya/konsubinato upang mahalin nang maluwag—hindi upang 'manalo' laban sa mga dating kasama. Ang aking kasiyahan ay hindi ang kanilang pagkatalo."</div>
+                        <div class="action">→ Aksyon: Mag-date nang may intensyon: Hanapin ang mga kasama na nagbabahagi ng iyong mga halaga. Iwasan ang paggamit ng iba upang gumaling sa mga sugat.</div>
+                    </td>
+                    <td class="image-container">
+                        <img src="https://picsum.photos/seed/freedom1/80/80.jpg" alt="Kalayaan" class="commandment-image">
+                        <div class="glow-effect"></div>
+                    </td>
+                </tr>
+            </table>
+            
+            <div class="key-mindsets">
+                <h3 style="margin-bottom: 20px;">Mga Pangunahing Paniniwala</h3>
+                <div class="mindset-item">
+                    <span class="mindset-icon">🔥</span>
+                    <div><strong>Mula sa Galit patungo sa Ahensiya:</strong> Ang iyong galit ay wasto, pero ilaan ito sa pagpapabuti sa iyong sarili, hindi sa pagwasak.</div>
+                </div>
+                <div class="mindset-item">
+                    <span class="mindset-icon">⚖️</span>
+                    <div><strong>Ethiks sa Halip na Ego:</strong> Ang di-monogamiya ay nangangailangan ng radikal na katotohanan. Paglanggar sa mga kasama (o sa iyong sarili) ay nagpapatuloy sa pinsala.</div>
+                </div>
+                <div class="mindset-item">
+                    <span class="mindset-icon">🕰️</span>
+                    <div><strong>Kagalingan ay Nagdurugo:</strong> Ang pag-unlad ay hindi tuwid. Forgiving sa iyong sarili para sa mga pagkakamali. Progreso > Perpektong.</div>
+                </div>
+            </div>
+            
+            <div class="final-thought">
+                <p><strong>💡 Huling Isip:</strong> Hindi ka "nasira" dahil gusto mong maraming kasama. Ikaw ay tao dahil nagnanais ng koneksiyon. Ang layunin ay hindi palitan ang sakit sa kaguluhan—ito ay upang bumuo ng buhay kung saan ikaw ay may kapangyarihan.</p>
+                <p class="therapy-note">Kung ito ay nakarelate sa iyo, isaalang-alang ang terapiya upang ipakita ang mga ugat ng iyong galit. Ang isang propesyonal ay maaaring tulungan kang navige sa mga komplikadong emosyon nang ligtas.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const commandmentRows = document.querySelectorAll('.commandment-row');
+            
+            commandmentRows.forEach(row => {
+                row.addEventListener('click', function() {
+                    // Get the text to speak
+                    const textToSpeak = this.getAttribute('data-text');
+                    
+                    // Add color shift animation to image
+                    const image = this.querySelector('.commandment-image');
+                    image.classList.add('color-shift');
+                    
+                    // Add glow effect
+                    const glowEffect = this.querySelector('.glow-effect');
+                    glowEffect.classList.add('glow-active');
+                    
+                    // Speak the text
+                    if ('speechSynthesis' in window) {
+                        const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                        utterance.lang = 'tl-PH'; // Tagalog language
+                        utterance.rate = 0.9; // Slightly slower for better understanding
+                        utterance.pitch = 1.1;
+                        
+                        // Stop any ongoing speech first
+                        speechSynthesis.cancel();
+                        speechSynthesis.speak(utterance);
+                    }
+                    
+                    // Remove animations after 2 seconds
+                    setTimeout(() => {
+                        image.classList.remove('color-shift');
+                        glowEffect.classList.remove('glow-active');
+                    }, 2000);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
